@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entre párrafos | Pedido</title>
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <a class="marca" href="index.html">
+      <img src="assets/img/logo.svg" alt="Logo de Entre párrafos" width="40" height="40">
+      <span>Entre párrafos</span>
+    </a>
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="carrito.html">Carrito <span id="contadorCarrito" class="contador-carrito"></span></a>
+      <a href="promociones.html">Promociones</a>
+      <a href="pedido.html" class="activo">Pedido</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <h1>Haz tu pedido</h1>
+      <p>Revisa los libros de tu carrito, completa tus datos y confirma.</p>
+    </section>
+
+    <section class="seccion">
+      <h2>Tu carrito</h2>
+      <div id="resumenCarrito" class="ficha"></div>
+
+      <h2>Tus datos</h2>
+      <form id="formPedido" class="formulario" novalidate>
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" placeholder="Ej: Juan Perez">
+
+        <label for="correo">Correo electrónico</label>
+        <input type="text" id="correo" placeholder="Ej: JuanPe@correo.com">
+
+        <label for="telefono">Teléfono (9 dígitos)</label>
+        <input type="text" id="telefono" placeholder="Ej: 987654321">
+
+        <label for="entrega">Tipo de entrega</label>
+        <select id="entrega">
+          <option value="recojo">Recojo en tienda (gratis)</option>
+          <option value="delivery">Delivery (+ S/ 8.00)</option>
+        </select>
+
+        <label for="direccion">Dirección (solo para delivery)</label>
+        <input type="text" id="direccion" placeholder="Ej: Av. Los Libros 123">
+
+        <button type="submit" class="boton">Confirmar pedido</button>
+      </form>
+
+      <div id="erroresPedido" class="mensaje"></div>
+      <div id="resumenPedido" class="resultado oculto"></div>
+
+      <h2>Información de entrega</h2>
+      <ul class="lista-simple">
+        <li>Recojo en tienda: Av. Los Libros 123, Lima, en nuestro horario de atención.</li>
+        <li>Delivery: costo fijo de S/ 8.00 dentro de Lima.</li>
+        <li>Los libros digitales no tienen envoltura de regalo.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="pie-columnas">
+      <div>
+        <h3>Entre párrafos</h3>
+        <p>Librería independiente de novelas, clásicos, poesía y cuentos. Leemos contigo desde 2020.</p>
+      </div>
+      <div>
+        <h3>Navegación</h3>
+        <p><a href="index.html">Inicio</a></p>
+        <p><a href="catalogo.html">Catálogo</a></p>
+        <p><a href="carrito.html">Carrito</a></p>
+        <p><a href="promociones.html">Promociones</a></p>
+        <p><a href="pedido.html">Pedido</a></p>
+      </div>
+      <div>
+        <h3>Horario</h3>
+        <p>Lunes a viernes: 10:00 a 20:00</p>
+        <p>Sábados: 10:00 a 18:00</p>
+        <p>Domingos: cerrado</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p>Av. Los Libros 123, Lima</p>
+        <p>987 654 321</p>
+        <p>hola@entreparrafos.pe</p>
+      </div>
+    </div>
+    <p class="pie-final">Entre párrafos &copy; 2026</p>
+  </footer>
+
+  <script src="assets/js/comun.js"></script>
+  <script src="assets/js/pedido.js"></script>
+</body>
+</html>

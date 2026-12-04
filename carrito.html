@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entre párrafos | Carrito</title>
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <a class="marca" href="index.html">
+      <img src="assets/img/logo.svg" alt="Logo de Entre párrafos" width="40" height="40">
+      <span>Entre párrafos</span>
+    </a>
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="carrito.html" class="activo">Carrito <span id="contadorCarrito" class="contador-carrito"></span></a>
+      <a href="promociones.html">Promociones</a>
+      <a href="pedido.html">Pedido</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <h1>Tu carrito</h1>
+      <p>Agrega varios libros, cambia las cantidades o elimina los que ya no quieras.</p>
+    </section>
+
+    <section class="seccion">
+
+      <h2>Agregar un libro</h2>
+      <div class="formulario">
+        <label for="libroCot">Libro</label>
+        <select id="libroCot">
+              <option value="">-- Selecciona --</option>
+              <option value="Cien años de soledad" data-precio="55" data-img="assets/img/libros/100Años.jpg">Cien años de soledad (S/ 55.00)</option>
+              <option value="Pedro Páramo" data-precio="35" data-img="assets/img/libros/PedroParamo.jpg">Pedro Páramo (S/ 35.00)</option>
+              <option value="El principito" data-precio="30" data-img="assets/img/libros/Principito.jpg">El principito (S/ 30.00)</option>
+              <option value="La ciudad y los perros" data-precio="48" data-img="assets/img/libros/LaCiudadYLosPerros.jpg">La ciudad y los perros (S/ 48.00)</option>
+              <option value="Don Quijote de la Mancha" data-precio="70" data-img="assets/img/libros/DonQuijote.jpg">Don Quijote de la Mancha (S/ 70.00)</option>
+              <option value="Rayuela" data-precio="52" data-img="assets/img/libros/Rayuela.jpg">Rayuela (S/ 52.00)</option>
+              <option value="Los ríos profundos" data-precio="38" data-img="assets/img/libros/RiosProfundos.jpg">Los ríos profundos (S/ 38.00)</option>
+              <option value="Crónica de una muerte anunciada" data-precio="32" data-img="assets/img/libros/Cronicas.jpg">Crónica de una muerte anunciada (S/ 32.00)</option>
+              <option value="Veinte poemas de amor y una canción desesperada" data-precio="28" data-img="assets/img/libros/VeintePoemas.jpg">Veinte poemas de amor y una canción desesperada (S/ 28.00)</option>
+              <option value="Trilce" data-precio="30" data-img="assets/img/libros/Trilce.jpg">Trilce (S/ 30.00)</option>
+              <option value="Ficciones" data-precio="40" data-img="assets/img/libros/Ficciones.jpg">Ficciones (S/ 40.00)</option>
+              <option value="Crimen y castigo" data-precio="62" data-img="assets/img/libros/CrimenYCastigo.jpg">Crimen y castigo (S/ 62.00)</option>
+        </select>
+
+        <label for="formato">Formato</label>
+        <select id="formato">
+          <option value="blanda">Tapa blanda (precio normal)</option>
+          <option value="dura">Tapa dura (+30 %)</option>
+          <option value="digital">Digital (-20 %)</option>
+        </select>
+
+        <label for="cantidad">Cantidad (1 a 20)</label>
+        <input type="number" id="cantidad" value="1" min="1" max="20">
+
+        <button type="button" id="btnAgregar" class="boton vino">Agregar al carrito</button>
+      </div>
+      <p id="mensajeAgregar" class="mensaje"></p>
+
+      <h2>Productos en tu carrito</h2>
+      <div id="listaCarrito"></div>
+
+      <label class="casilla">
+        <input type="checkbox" id="regalo"> Envolver para regalo (+ S/ 6.00, solo si hay libros físicos)
+      </label>
+
+      <div id="totales" class="resultado oculto"></div>
+
+      <p id="mensajeCupon" class="mensaje"></p>
+      <p class="nota">¿Tienes un cupón? Ingrésalo en la página de <a href="promociones.html">Promociones</a>.</p>
+
+      <div class="acciones">
+        <button type="button" id="btnVaciar" class="boton">Vaciar carrito</button>
+        <button type="button" id="btnQuitarCupon" class="boton">Quitar cupón</button>
+        <a class="boton" href="catalogo.html">Seguir comprando</a>
+        <a class="boton vino" href="pedido.html">Continuar con el pedido</a>
+      </div>
+
+      <h3>¿Cómo se calcula tu total?</h3>
+      <ol class="pasos">
+        <li>Cada libro se calcula según su formato y su cantidad.</li>
+        <li>Se suman todos los libros del carrito.</li>
+        <li>Se resta el descuento por cantidad: 5 % desde 3 libros y 10 % desde 5 libros en total.</li>
+        <li>Se resta el descuento del cupón, si lo hay.</li>
+        <li>Se suma la envoltura de regalo, si la elegiste.</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="pie-columnas">
+      <div>
+        <h3>Entre párrafos</h3>
+        <p>Librería independiente de novelas, clásicos, poesía y cuentos. Leemos contigo desde 2020.</p>
+      </div>
+      <div>
+        <h3>Navegación</h3>
+        <p><a href="index.html">Inicio</a></p>
+        <p><a href="catalogo.html">Catálogo</a></p>
+        <p><a href="carrito.html">Carrito</a></p>
+        <p><a href="promociones.html">Promociones</a></p>
+        <p><a href="pedido.html">Pedido</a></p>
+      </div>
+      <div>
+        <h3>Horario</h3>
+        <p>Lunes a viernes: 10:00 a 20:00</p>
+        <p>Sábados: 10:00 a 18:00</p>
+        <p>Domingos: cerrado</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p>Av. Los Libros 123, Lima</p>
+        <p>987 654 321</p>
+        <p>hola@entreparrafos.pe</p>
+      </div>
+    </div>
+    <p class="pie-final">Entre párrafos &copy; 2026</p>
+  </footer>
+
+  <script src="assets/js/comun.js"></script>
+  <script src="assets/js/carrito.js"></script>
+</body>
+</html>

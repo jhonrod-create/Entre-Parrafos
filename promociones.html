@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entre párrafos | Promociones</title>
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <a class="marca" href="index.html">
+      <img src="assets/img/logo.svg" alt="Logo de Entre párrafos" width="40" height="40">
+      <span>Entre párrafos</span>
+    </a>
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="carrito.html">Carrito <span id="contadorCarrito" class="contador-carrito"></span></a>
+      <a href="promociones.html" class="activo">Promociones</a>
+      <a href="pedido.html">Pedido</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <h1>Promociones</h1>
+      <p>Descuentos por cantidad y cupones para tus próximas lecturas.</p>
+    </section>
+
+    <section class="seccion">
+      <h2>Cupones disponibles</h2>
+      <div class="cupones">
+        <div class="cupon-tarjeta">
+          <strong>LECTOR10</strong>
+          <p>10 %% de descuento en cualquier compra.</p>
+        </div>
+        <div class="cupon-tarjeta">
+          <strong>VINO15</strong>
+          <p>15 %% de descuento en compras desde S/ 100.00.</p>
+        </div>
+      </div>
+
+      <h2>Descuento por cantidad</h2>
+      <p>Se aplica solo en el carrito. Ejemplo con un libro de S/ 50.00:</p>
+      <div class="tabla-contenedor">
+        <table>
+          <thead>
+            <tr><th>Cantidad</th><th>Descuento</th><th>Total</th></tr>
+          </thead>
+          <tbody id="tablaDescuentos"></tbody>
+        </table>
+      </div>
+
+      <h2>Aplica tu cupón</h2>
+      <div class="fila">
+        <input type="text" id="cupon" placeholder="Escribe tu cupón">
+        <button type="button" id="btnCupon" class="boton">Aplicar cupón</button>
+      </div>
+      <p id="mensajeCupon" class="mensaje"></p>
+
+      <div class="acciones">
+        <a class="boton vino" href="carrito.html">Ir al carrito</a>
+      </div>
+
+      <h2>Condiciones</h2>
+      <ul class="lista-simple">
+        <li>Solo se usa un cupón por pedido.</li>
+        <li>El cupón se aplica después del descuento por cantidad.</li>
+        <li>La envoltura de regalo y el delivery no tienen descuento.</li>
+        <li>VINO15 se valida con el monto de tu carrito, antes de la envoltura.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="pie-columnas">
+      <div>
+        <h3>Entre párrafos</h3>
+        <p>Librería independiente de novelas, clásicos, poesía y cuentos. Leemos contigo desde 2020.</p>
+      </div>
+      <div>
+        <h3>Navegación</h3>
+        <p><a href="index.html">Inicio</a></p>
+        <p><a href="catalogo.html">Catálogo</a></p>
+        <p><a href="carrito.html">Carrito</a></p>
+        <p><a href="promociones.html">Promociones</a></p>
+        <p><a href="pedido.html">Pedido</a></p>
+      </div>
+      <div>
+        <h3>Horario</h3>
+        <p>Lunes a viernes: 10:00 a 20:00</p>
+        <p>Sábados: 10:00 a 18:00</p>
+        <p>Domingos: cerrado</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p>Av. Los Libros 123, Lima</p>
+        <p>987 654 321</p>
+        <p>hola@entreparrafos.pe</p>
+      </div>
+    </div>
+    <p class="pie-final">Entre párrafos &copy; 2026</p>
+  </footer>
+
+  <script src="assets/js/comun.js"></script>
+  <script src="assets/js/promociones.js"></script>
+</body>
+</html>

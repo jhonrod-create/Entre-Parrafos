@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entre párrafos | Inicio</title>
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <a class="marca" href="index.html">
+      <img src="assets/img/logo.svg" alt="Logo de Entre párrafos" width="40" height="40">
+      <span>Entre párrafos</span>
+    </a>
+    <nav class="menu">
+      <a href="index.html" class="activo">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="carrito.html">Carrito <span id="contadorCarrito" class="contador-carrito"></span></a>
+      <a href="promociones.html">Promociones</a>
+      <a href="pedido.html">Pedido</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="portada">
+      <h1>Cada página es una puerta.</h1>
+      <p>Somos una librería independiente. Encuentra novelas, clásicos y poesía, y pide tus libros desde casa.</p>
+      <div class="acciones centrado">
+        <a class="boton" href="catalogo.html">Ver catálogo</a>
+        <a class="boton contorno" href="promociones.html">Ver promociones</a>
+      </div>
+    </section>
+
+    <!-- Vistazo: catálogo -->
+    <section class="franja">
+      <div class="seccion">
+        <h2>Catálogo</h2>
+        <p>Algunos de nuestros libros más pedidos. En el catálogo completo hay 12 títulos para filtrar por género o buscar por nombre.</p>
+        <div class="tarjetas cuatro">
+          <article class="tarjeta">
+            <a href="catalogo.html"><img src="assets/img/libros/100Años.jpg" alt="Portada de Cien años de soledad"></a>
+            <h3>Cien años de soledad</h3>
+            <p>Gabriel García Márquez</p>
+            <p class="precio">S/ 55.00</p>
+          </article>
+          <article class="tarjeta">
+            <a href="catalogo.html"><img src="assets/img/libros/PedroParamo.jpg" alt="Portada de Pedro Páramo"></a>
+            <h3>Pedro Páramo</h3>
+            <p>Juan Rulfo</p>
+            <p class="precio">S/ 35.00</p>
+          </article>
+          <article class="tarjeta">
+            <a href="catalogo.html"><img src="assets/img/libros/Principito.jpg" alt="Portada de El principito"></a>
+            <h3>El principito</h3>
+            <p>Antoine de Saint-Exupéry</p>
+            <p class="precio">S/ 30.00</p>
+          </article>
+          <article class="tarjeta">
+            <a href="catalogo.html"><img src="assets/img/libros/LaCiudadYLosPerros.jpg" alt="Portada de La ciudad y los perros"></a>
+            <h3>La ciudad y los perros</h3>
+            <p>Mario Vargas Llosa</p>
+            <p class="precio">S/ 48.00</p>
+          </article>
+        </div>
+        <div class="acciones">
+          <a class="boton vino" href="catalogo.html">Ver catálogo completo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vistazo: carrito -->
+    <section class="franja clara">
+      <div class="seccion">
+        <h2>Carrito</h2>
+        <p>Agrega varios libros, cambia las cantidades, elimina los que ya no quieras y mira tu total al instante:</p>
+        <ul class="lista-simple">
+          <li>Tapa blanda, tapa dura (+30 %) o digital (-20 %).</li>
+          <li>Descuento automático desde 3 libros.</li>
+          <li>Envoltura para regalo opcional en libros físicos.</li>
+        </ul>
+        <div class="acciones">
+          <a class="boton vino" href="carrito.html">Ir al carrito</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vistazo: promociones -->
+    <section class="franja">
+      <div class="seccion">
+        <h2>Promociones</h2>
+        <div class="cupones">
+          <div class="cupon-tarjeta">
+            <strong>LECTOR10</strong>
+            <p>10 % de descuento en tu compra.</p>
+          </div>
+          <div class="cupon-tarjeta">
+            <strong>VINO15</strong>
+            <p>15 % de descuento en compras desde S/ 100.00.</p>
+          </div>
+        </div>
+        <div class="acciones">
+          <a class="boton vino" href="promociones.html">Ver todas las promociones</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vistazo: pedido -->
+    <section class="franja clara">
+      <div class="seccion">
+        <h2>Pedido</h2>
+        <p>Así de fácil es comprar en Entre párrafos:</p>
+        <ol class="pasos">
+          <li>Elige tus libros en el catálogo.</li>
+          <li>Revisa el total en tu carrito.</li>
+          <li>Aplica un cupón si tienes uno.</li>
+          <li>Completa tus datos y confirma tu pedido.</li>
+        </ol>
+        <div class="acciones">
+          <a class="boton vino" href="pedido.html">Hacer mi pedido</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre nosotros -->
+    <section class="franja">
+      <div class="seccion">
+        <h2>Nuestra librería</h2>
+        <p>Entre párrafos nació como un rincón para quienes disfrutan de un buen libro y una buena conversación. Seleccionamos cada título a mano y atendemos pedidos por la web para que tu próxima lectura llegue a casa o te espere en la tienda.</p>
+        <p class="nota">Visítanos en Av. Los Libros 123, Lima. Lunes a viernes de 10:00 a 20:00 y sábados de 10:00 a 18:00.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="pie-columnas">
+      <div>
+        <h3>Entre párrafos</h3>
+        <p>Librería independiente de novelas, clásicos, poesía y cuentos. Leemos contigo desde 2020.</p>
+      </div>
+      <div>
+        <h3>Navegación</h3>
+        <p><a href="index.html">Inicio</a></p>
+        <p><a href="catalogo.html">Catálogo</a></p>
+        <p><a href="carrito.html">Carrito</a></p>
+        <p><a href="promociones.html">Promociones</a></p>
+        <p><a href="pedido.html">Pedido</a></p>
+      </div>
+      <div>
+        <h3>Horario</h3>
+        <p>Lunes a viernes: 10:00 a 20:00</p>
+        <p>Sábados: 10:00 a 18:00</p>
+        <p>Domingos: cerrado</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p>Av. Los Libros 123, Lima</p>
+        <p>987 654 321</p>
+        <p>hola@entreparrafos.pe</p>
+      </div>
+    </div>
+    <p class="pie-final">Entre párrafos &copy; 2026</p>
+  </footer>
+
+  <script src="assets/js/comun.js"></script>
+</body>
+</html>

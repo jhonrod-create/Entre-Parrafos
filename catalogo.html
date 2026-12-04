@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entre párrafos | Catálogo</title>
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <a class="marca" href="index.html">
+      <img src="assets/img/logo.svg" alt="Logo de Entre párrafos" width="40" height="40">
+      <span>Entre párrafos</span>
+    </a>
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html" class="activo">Catálogo</a>
+      <a href="carrito.html">Carrito <span id="contadorCarrito" class="contador-carrito"></span></a>
+      <a href="promociones.html">Promociones</a>
+      <a href="pedido.html">Pedido</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <h1>Catálogo</h1>
+      <p>Novelas, clásicos, poesía y cuentos. Filtra por género o busca por título o autor.</p>
+    </section>
+
+    <section class="seccion">
+      <div class="filtros">
+        <div>
+          <label for="filtroGenero">Género</label>
+          <select id="filtroGenero">
+            <option value="todos">Todos los géneros</option>
+            <option value="Novela">Novela</option>
+            <option value="Clásico">Clásico</option>
+            <option value="Poesía">Poesía</option>
+            <option value="Cuentos">Cuentos</option>
+            <option value="Fábula">Fábula</option>
+          </select>
+        </div>
+        <div>
+          <label for="buscador">Buscar</label>
+          <input type="text" id="buscador" placeholder="Título o autor">
+        </div>
+      </div>
+
+      <p id="contador" class="nota"></p>
+      <p id="mensajeCatalogo" class="mensaje"></p>
+
+      <div class="rejilla-libros" id="listaLibros">
+        <article class="libro" data-titulo="Cien años de soledad" data-autor="Gabriel García Márquez" data-genero="Novela" data-precio="55">
+          <img src="assets/img/libros/100Años.jpg" alt="Portada de Cien años de soledad" loading="lazy">
+          <div class="libro-info">
+            <span class="etiqueta"></span>
+            <h3>Cien años de soledad</h3>
+            <p class="autor">Gabriel García Márquez - Novela</p>
+            <p class="desc">La historia de la familia Buendía en el pueblo de Macondo.</p>
+            <p class="precio">S/ 55.00</p>
+            <button type="button" class="boton vino btn-agregar" data-libro="Cien años de soledad">Agregar al carrito</button>
+          </div>
+        </article>
+        <article class="libro" data-titulo="Pedro Páramo" data-autor="Juan Rulfo" data-genero="Novela" data-precio="35">
+          <img src="assets/img/libros/PedroParamo.jpg" alt="Portada de Pedro Páramo" loading="lazy">
+          <div class="libro-info">
+            <span class="etiqueta"></span>
+            <h3>Pedro Páramo</h3>
+            <p class="autor">Juan Rulfo - Novela</p>
+            <p class="desc">Un hombre viaja a Comala en busca de su padre y encuentra un pueblo de voces.</p>
+            <p class="precio">S/ 35.00</p>
+            <button type="button" class="boton vino btn-agregar" data-libro="Pedro Páramo">Agregar al carrito</button>
+          </div>
+        </article>
+        <article class="libro" data-titulo="El principito" data-autor="Antoine de Saint-Exupéry" data-genero="Fábula" data-precio="30">
+          <img src="assets/img/libros/Principito.jpg" alt="Portada de El principito" loading="lazy">
+          <div class="libro-info">
+            <span class="etiqueta"></span>
+            <h3>El principito</h3>
+            <p class="autor">Antoine de Saint-Exupéry - Fábula</p>
+            <p class="desc">Un pequeño príncipe recorre planetas y descubre lo esencial de la vida.</p>
+            <p class="precio">S/ 30.00</p>
+            <button type="button" class="boton vino btn-agregar" data-libro="El principito">Agregar al carrito</button>
+          </div>
+        </article>
+        <article class="libro" data-titulo="La ciudad y los perros" data-autor="Mario Vargas Llosa" data-genero="Novela" data-precio="48">
+          <img src="assets/img/libros/LaCiudadYLosPerros.jpg" alt="Portada de La ciudad y los perros" loading="lazy">
+          <div class="libro-info">
+            <span class="etiqueta"></span>
+            <h3>La ciudad y los perros</h3>
+            <p class="autor">Mario Vargas Llosa - Novela</p>
+            <p class="desc">La vida de unos cadetes en un colegio militar de Lima.</p>
+            <p class="precio">S/ 48.00</p>
+            <button type="button" class="boton vino btn-agregar" data-libro="La ciudad y los perros">Agregar al carrito</button>
+          </div>
+        </article>
+        <article class="libro" data-titulo="Don Quijote de la Mancha" data-autor="Miguel de Cervantes" data-genero="Clásico" data-precio="70">
+          <img src="assets/img/libros/DonQuijote.jpg" alt="Portada de Don Quijote de la Mancha" loading="lazy">
+          <div class="libro-info">
+            <span class="etiqueta"></span>
+            <h3>Don Quijote de la Mancha</h3>
+            <p class="autor">Miguel de Cervantes - Clásico</p>
+            <p class="desc">Las aventuras de un hidalgo que decide convertirse en caballero andante.</p>
+            <p class="precio">S/ 70.00</p>
+            <button type="button" class="boton vino btn-agregar" data-libro="Don Quijote de la Mancha">Agregar al carrito</button>
+          </div>
+        </article>
+        <article class="libro" data-titulo="Rayuela" data-autor="Julio Cortázar" data-genero="Novela" data-precio="52">
+          <img src="assets/img/libros/Rayuela.jpg" alt="Portada de Rayuela" loading="lazy">
+          <div class="libro-info">
+            <span class="etiqueta"></span>
+            <h3>Rayuela</h3>
+            <p class="autor">Julio Cortázar - Novela</p>
+            <p class="desc">Una novela que se puede leer en más de un orden, entre París y Buenos Aires.</p>
+            <p class="precio">S/ 52.00</p>
+            <button type="button" class="boton vino btn-agregar" data-libro="Rayuela">Agregar al carrito</button>
+          </div>
+        </article>
+        <article class="libro" data-titulo="Los ríos profundos" data-autor="José María Arguedas" data-genero="Novela" data-precio="38">
+          <img src="assets/img/libros/RiosProfundos.jpg" alt="Portada de Los ríos profundos" loading="lazy">
+          <div class="libro-info">
+            <span class="etiqueta"></span>
+            <h3>Los ríos profundos</h3>
+            <p class="autor">José María Arguedas - Novela</p>
+            <p class="desc">Ernesto, un niño criado entre dos mundos, descubre los Andes y su gente.</p>
+            <p class="precio">S/ 38.00</p>
+            <button type="button" class="boton vino btn-agregar" data-libro="Los ríos profundos">Agregar al carrito</button>
+          </div>
+        </article>
+        <article class="libro" data-titulo="Crónica de una muerte anunciada" data-autor="Gabriel García Márquez" data-genero="Novela" data-precio="32">
+          <img src="assets/img/libros/Cronicas.jpg" alt="Portada de Crónica de una muerte anunciada" loading="lazy">
+          <div class="libro-info">
+            <span class="etiqueta"></span>
+            <h3>Crónica de una muerte anunciada</h3>
+            <p class="autor">Gabriel García Márquez - Novela</p>
+            <p class="desc">Un pueblo entero sabe que van a matar a Santiago Nasar, y nadie lo evita.</p>
+            <p class="precio">S/ 32.00</p>
+            <button type="button" class="boton vino btn-agregar" data-libro="Crónica de una muerte anunciada">Agregar al carrito</button>
+          </div>
+        </article>
+        <article class="libro" data-titulo="Veinte poemas de amor y una canción desesperada" data-autor="Pablo Neruda" data-genero="Poesía" data-precio="28">
+          <img src="assets/img/libros/VeintePoemas.jpg" alt="Portada de Veinte poemas de amor y una canción desesperada" loading="lazy">
+          <div class="libro-info">
+            <span class="etiqueta"></span>
+            <h3>Veinte poemas de amor y una canción desesperada</h3>
+            <p class="autor">Pablo Neruda - Poesía</p>
+            <p class="desc">Poemas de amor que se volvieron un clásico de la poesía en español.</p>
+            <p class="precio">S/ 28.00</p>
+            <button type="button" class="boton vino btn-agregar" data-libro="Veinte poemas de amor y una canción desesperada">Agregar al carrito</button>
+          </div>
+        </article>
+        <article class="libro" data-titulo="Trilce" data-autor="César Vallejo" data-genero="Poesía" data-precio="30">
+          <img src="assets/img/libros/Trilce.jpg" alt="Portada de Trilce" loading="lazy">
+          <div class="libro-info">
+            <span class="etiqueta"></span>
+            <h3>Trilce</h3>
+            <p class="autor">César Vallejo - Poesía</p>
+            <p class="desc">Poemario de lenguaje experimental del poeta peruano César Vallejo.</p>
+            <p class="precio">S/ 30.00</p>
+            <button type="button" class="boton vino btn-agregar" data-libro="Trilce">Agregar al carrito</button>
+          </div>
+        </article>
+        <article class="libro" data-titulo="Ficciones" data-autor="Jorge Luis Borges" data-genero="Cuentos" data-precio="40">
+          <img src="assets/img/libros/Ficciones.jpg" alt="Portada de Ficciones" loading="lazy">
+          <div class="libro-info">
+            <span class="etiqueta"></span>
+            <h3>Ficciones</h3>
+            <p class="autor">Jorge Luis Borges - Cuentos</p>
+            <p class="desc">Cuentos sobre laberintos, bibliotecas y espejos.</p>
+            <p class="precio">S/ 40.00</p>
+            <button type="button" class="boton vino btn-agregar" data-libro="Ficciones">Agregar al carrito</button>
+          </div>
+        </article>
+        <article class="libro" data-titulo="Crimen y castigo" data-autor="Fiódor Dostoievski" data-genero="Clásico" data-precio="62">
+          <img src="assets/img/libros/CrimenYCastigo.jpg" alt="Portada de Crimen y castigo" loading="lazy">
+          <div class="libro-info">
+            <span class="etiqueta"></span>
+            <h3>Crimen y castigo</h3>
+            <p class="autor">Fiódor Dostoievski - Clásico</p>
+            <p class="desc">Un joven estudiante enfrenta su conciencia después de un crimen.</p>
+            <p class="precio">S/ 62.00</p>
+            <button type="button" class="boton vino btn-agregar" data-libro="Crimen y castigo">Agregar al carrito</button>
+          </div>
+        </article>
+      </div>
+
+      <p id="sinResultados" class="resultado error oculto">No encontramos libros con ese género o texto. Prueba con otra búsqueda.</p>
+
+      <div class="acciones">
+        <a class="boton vino" href="carrito.html">Ir al carrito</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="pie-columnas">
+      <div>
+        <h3>Entre párrafos</h3>
+        <p>Librería independiente de novelas, clásicos, poesía y cuentos. Leemos contigo desde 2020.</p>
+      </div>
+      <div>
+        <h3>Navegación</h3>
+        <p><a href="index.html">Inicio</a></p>
+        <p><a href="catalogo.html">Catálogo</a></p>
+        <p><a href="carrito.html">Carrito</a></p>
+        <p><a href="promociones.html">Promociones</a></p>
+        <p><a href="pedido.html">Pedido</a></p>
+      </div>
+      <div>
+        <h3>Horario</h3>
+        <p>Lunes a viernes: 10:00 a 20:00</p>
+        <p>Sábados: 10:00 a 18:00</p>
+        <p>Domingos: cerrado</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p>Av. Los Libros 123, Lima</p>
+        <p>987 654 321</p>
+        <p>hola@entreparrafos.pe</p>
+      </div>
+    </div>
+    <p class="pie-final">Entre párrafos &copy; 2026</p>
+  </footer>
+
+  <script src="assets/js/comun.js"></script>
+  <script src="assets/js/catalogo.js"></script>
+</body>
+</html>
